@@ -1,0 +1,6 @@
+{
+  "name": "Cabin Crew Recruitment",
+  "description": "Premium workflow platform for AirAsia cabin crew selection, covering online registration, on-site height/weight verification, interactive assessment checklists, and finalist shortlists.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
